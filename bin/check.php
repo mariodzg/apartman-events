@@ -15,7 +15,7 @@
 $root = dirname(__DIR__);
 $stamp = in_array('--stamp', $argv, true);
 $problems = 0;
-$feeds = glob($root.'/*/events.json');
+$feeds = glob($root.'/public/*/events.json');
 
 if (! $feeds) {
     fwrite(STDERR, "No feeds found.\n");
@@ -40,7 +40,7 @@ foreach ($feeds as $file) {
     }
 
     if (($data['region'] ?? null) !== $region) {
-        $fail('"region" must equal the folder name ('.$region.')');
+        $fail('"region" must equal the folder name under public/ ('.$region.')');
     }
 
     foreach ($data['events'] as $i => $e) {

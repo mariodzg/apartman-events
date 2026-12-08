@@ -6,14 +6,15 @@ Poslužuje se kao statična stranica (npr. `events.example.net`); jezgra klijent
 ## Struktura
 
 ```
-zagreb/
-  events.json        feed regije (ime mape = "region" u datoteci = apartman.events.region u klijentu)
-  events.example.json  predložak sa svim poljima
-  img/               fotografije (samo one s dopuštenjem + navedenim autorom/izvorom)
-<nova-regija>/events.json
+public/              <- document root na serveru (Ploi "web directory"); samo ovo se poslužuje
+  zagreb/
+    events.json        feed regije (ime mape = "region" u datoteci = apartman.events.region u klijentu)
+    events.example.json  predložak sa svim poljima
+    img/               fotografije (samo one s dopuštenjem + navedenim autorom/izvorom)
+  <nova-regija>/events.json
 ```
 
-Nova regija = nova mapa s `events.json` (`"region"` jednak imenu mape). Klijent bira regiju u configu:
+Nova regija = nova mapa u `public/` s `events.json` (`"region"` jednak imenu mape). Klijent bira regiju u configu:
 
 ```php
 'events' => [
