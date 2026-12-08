@@ -1,0 +1,29 @@
+{
+  "region": "zagreb",
+  "updated_at": "2026-12-08T12:00:00+01:00",
+  "events": [
+    {
+      "id": "primjer-1",
+      "title": { "hr": "Naziv događanja", "en": "Event name" },
+      "start": "2026-12-20",
+      "end": "2026-12-22",
+      "venue": { "hr": "Mjesto", "en": "Venue" },
+      "summary": { "hr": "Kratka činjenica o događanju, vlastitim riječima ili skraćeno iz izvora.", "en": "A short fact about the event." },
+      "url": "https://www.infozagreb.hr/...",
+      "source": "Turistička zajednica grada Zagreba",
+      "image": {
+        "file": "img/primjer-1.jpg",
+        "author": "Ime Prezime",
+        "credit": { "hr": "Fotografija iz arhive TZGZ-a", "en": "Photo from the TZGZ archive" },
+        "alt": { "hr": "Opis slike", "en": "Image description" }
+      }
+    },
+    {
+      "id": "primjer-2",
+      "title": "Događanje bez slike (samo tekst, datum i link)",
+      "start": "2026-12-27",
+      "url": "https://example.org/dogadjanje",
+      "source": "Organizator"
+    }
+  ]
+}
